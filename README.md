@@ -10,9 +10,9 @@
 - 📚 IEEE-published researcher.
 - 💻 Building practical security tools and secure software solutions.
 
-## Featured Project
+## Featured Website
 
-- ☕ **[coffee-cli](https://github.com/mohammedahmed23/coffee-cli)** — An offline-first Rust CLI for macOS and Linux that explains terminal commands in plain language and flags security risks before you execute them.
+- 🌐 **[CyberTrick](https://cybertrick.org)** — A cybersecurity and technology platform sharing practical guides, security insights, Linux resources, and open-source tools.
 
 ## Areas of Interest
 
